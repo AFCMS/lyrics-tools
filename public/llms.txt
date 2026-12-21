@@ -1,0 +1,4 @@
+# Lyrics Tools
+
+Preview LRC, Enhanced LRC, or TTML lyrics in sync with a local audio or video file.
+Both files are read in the browser and are not uploaded.
